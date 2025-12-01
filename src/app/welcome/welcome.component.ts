@@ -7,5 +7,8 @@ import { Component } from '@angular/core';
 })
 export class WelcomeComponent {
 
-   welcomtText: any = "Online result system";
+   welcomtText: any = "Welcome To My Website...";
+   fontsize: any = "30px";
+   width: any = "400px";
+
 }
